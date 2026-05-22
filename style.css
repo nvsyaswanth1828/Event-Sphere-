@@ -1,0 +1,537 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background-color:#f4f7fb;
+}
+
+/* NAVBAR */
+.navbar{
+    background-color:#1e3a8a;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    font-size:18px;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:120px 20px;
+    background:linear-gradient(to right,#2563eb,#1e3a8a);
+    color:white;
+}
+
+.hero h2{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:22px;
+    margin-top:20px;
+}
+
+/* BUTTON */
+button{
+    background-color:#2563eb;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    opacity:0.8;
+}
+
+/* EVENTS */
+.events{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:300px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0px 2px 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+    border-radius:10px;
+}
+
+.card h3{
+    color:#1e3a8a;
+}
+
+/* LOGIN / REGISTER */
+.login-box{
+    background:white;
+    width:300px;
+    margin:100px auto;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0px 2px 10px rgba(0,0,0,0.2);
+}
+
+.login-box input, .login-box select{
+    width:90%;
+    padding:10px;
+    margin-top:15px;
+}
+
+/* DASHBOARD */
+.dashboard{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+    flex-wrap:wrap;
+}
+
+.dashboard-card{
+    background:white;
+    width:250px;
+    padding:30px;
+    text-align:center;
+    border-radius:10px;
+    box-shadow:0px 2px 10px rgba(0,0,0,0.2);
+}
+
+.dashboard-card h2{
+    color:#1e3a8a;
+}
+
+.dashboard-card p{
+    font-size:30px;
+    font-weight:bold;
+}
+
+/* SEARCH */
+.search-box{
+    text-align:center;
+    margin-top:30px;
+}
+
+.search-box input{
+    width:300px;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid gray;
+}
+
+/* FILTER BUTTONS */
+.filter-buttons{
+    margin:20px;
+    text-align:center;
+}
+
+.filter-buttons button{
+    margin:5px;
+}
+
+/* USER LIST */
+#userList{
+    list-style:none;
+    padding:20px;
+}
+
+/* EACH USER ROW */
+#userList li{
+    background:white;
+    margin-bottom:10px;
+    padding:12px;
+    border-radius:8px;
+
+    display:flex;
+    align-items:center;
+
+    box-shadow:0px 2px 5px rgba(0,0,0,0.1);
+}
+
+/* LEFT SIDE TEXT */
+.user-info{
+    flex:1;
+    word-break:break-word;
+}
+
+/* RIGHT SIDE BUTTONS */
+.btn-group{
+    display:flex;
+    gap:10px;
+    min-width:140px;
+    justify-content:flex-end;
+}
+
+/* EDIT BUTTON */
+.btn-group button:first-child{
+    background-color:orange;
+    color:white;
+}
+
+/* DELETE BUTTON */
+.btn-group button:last-child{
+    background-color:red;
+    color:white;
+}
+#userList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.user-info {
+    flex: 1;
+}
+
+.btn-group {
+    display: flex;
+    gap: 8px;
+}
+/* 📱 MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .nav-links {
+        margin-top: 10px;
+    }
+
+    .dashboard {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dashboard-card {
+        width: 90%;
+        margin-bottom: 15px;
+    }
+
+    #userList li {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .btn-group {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .filter-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    input {
+        width: 90%;
+    }
+}
+.user-card {
+    background: #ffffff;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.user-card:hover {
+    transform: scale(1.02);
+}
+
+.user-details h3 {
+    margin: 0;
+    color: #333;
+}
+
+.user-details p {
+    margin: 3px 0;
+    color: #555;
+}
+
+.user-actions button {
+    margin-left: 10px;
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+/* MODAL BACKGROUND */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+/* MODAL BOX */
+.modal-content {
+    background: white;
+    padding: 20px;
+    width: 300px;
+    margin: 100px auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* INPUTS */
+.modal-content input {
+    width: 90%;
+    margin: 8px 0;
+    padding: 8px;
+}
+/* 🔥 Smooth transition for everything */
+* {
+    transition: all 0.3s ease;
+}
+
+
+/* 🟦 USER CARD ANIMATION */
+.user-card {
+    background: #fff;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Hover effect */
+.user-card:hover {
+    transform: translateY(-5px) scale(1.01);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+/* 🎯 BUTTON STYLING */
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+
+/* 🟢 EDIT BUTTON */
+.edit-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* 🔴 DELETE BUTTON */
+.delete-btn {
+    background-color: #f44336;
+    color: white;
+}
+
+
+/* 💫 MODAL ANIMATION */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal content animation */
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    animation: popUp 0.3s ease;
+}
+
+/* Animation keyframes */
+@keyframes popUp {
+    from {
+        transform: scale(0.7);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+/* 🌙 DARK MODE */
+body.dark {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* cards */
+body.dark .user-card {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+/* navbar */
+body.dark .navbar {
+    background: #1a1a1a;
+}
+
+/* inputs */
+body.dark input {
+    background: #333;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* modal */
+body.dark .modal-content {
+    background: #1e1e1e;
+    color: white;
+}
+/* 🔔 TOAST STYLE */
+#toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #333;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 8px;
+    opacity: 0;
+    transition: 0.5s;
+    z-index: 999;
+}
+
+#toast.show {
+    opacity: 1;
+}
+
+#toast.success {
+    background: #28a745;
+}
+
+#toast.error {
+    background: #dc3545;
+}
+/* ============================= */
+/* 📱 MOBILE RESPONSIVE DESIGN */
+/* ============================= */
+
+@media (max-width: 768px) {
+
+    /* NAVBAR */
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-links {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    /* DASHBOARD CARDS */
+    .dashboard {
+        flex-direction: column;
+        gap: 15px;
+        padding: 10px;
+    }
+
+    .dashboard-card {
+        width: 100%;
+        text-align: center;
+    }
+
+    /* SEARCH */
+    .search-box input {
+        width: 90%;
+    }
+
+    /* FILTER BUTTONS */
+    .filter-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    /* USER CARD */
+    .user-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .user-actions {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .user-actions button {
+        width: 48%;
+    }
+
+    /* MODAL */
+    .modal-content {
+        width: 90%;
+        padding: 15px;
+    }
+
+    .modal-content input,
+    .modal-content select {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .modal-content button {
+        width: 48%;
+    }
+}
